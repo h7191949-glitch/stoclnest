@@ -1,0 +1,18 @@
+.cart-page {
+  width: min(1120px, calc(100% - 40px));
+  min-height: 65vh;
+  margin: 0 auto;
+  padding: 34px 0 56px;
+}
+
+.cart-page > h1 {
+  margin: 0 0 20px;
+  color: #183d2a;
+  font-size: 28px;
+}
+
+@media (max-width: 480px) {
+  .cart-page {
+    width: calc(100% - 28px);
+  }
+}

@@ -1,0 +1,137 @@
+
+.footer {
+  background: #183D2A;
+  color: #e8f1e8;
+  padding: 55px 5% 20px;
+}
+
+.footer-grid {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 50px;
+}
+
+.footer-brand {
+  color: #fff;
+  margin-bottom: 18px;
+}
+
+.footer-grid p {
+  color: #c3d2c6;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 340px;
+}
+
+.footer-grid h3 {
+  color: #b9ff66;
+  margin-bottom: 18px;
+  font-size: 16px;
+}
+
+.footer-grid > div > a:not(.brand) {
+  display: block;
+  color: #d5e1d7;
+  text-decoration: none;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.footer-grid > div > p {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.footer-bottom {
+  max-width: 1250px;
+  margin: 40px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #496452;
+  text-align: center;
+  color: #c3d2c6;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .footer-grid > div:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 420px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid > div:first-child {
+    grid-column: auto;
+  }
+}
+
+.footer {
+  padding: 28px max(calc((100% - 1090px) / 2), 34px) 12px;
+  background: #0c4b2c;
+  color: #f4fff5;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 35px;
+  padding-bottom: 22px;
+}
+
+.footer-brand {
+  margin-bottom: 8px;
+  color: white;
+}
+
+.footer-grid p,
+.footer-grid a {
+  color: #d7e8da;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.footer-grid h3 {
+  margin: 0 0 8px;
+  color: white;
+  font-size: 14px;
+}
+
+.footer-grid > div:not(:first-child) a,
+.footer-grid > div:not(:first-child) p {
+  display: block;
+  margin: 0;
+}
+
+.footer-bottom {
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,.2);
+  color: #d7e8da;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .footer {
+    padding: 28px 20px 12px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+
+  .footer-grid > div:first-child {
+    grid-column: 1 / -1;
+  }
+}

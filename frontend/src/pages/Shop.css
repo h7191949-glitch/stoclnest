@@ -1,0 +1,39 @@
+.shop-page {
+  width: min(1120px, calc(100% - 40px));
+  min-height: 65vh;
+  margin: 0 auto;
+  padding: 32px 0 56px;
+}
+
+.shop-heading {
+  margin-bottom: 24px;
+}
+
+.shop-heading p {
+  margin: 0 0 5px;
+  color: #18813a;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.shop-heading h1 {
+  margin: 0 0 7px;
+  font-size: 30px;
+}
+
+.shop-heading span {
+  color: #657369;
+  font-size: 14px;
+}
+
+@media (max-width: 500px) {
+  .shop-page {
+    width: calc(100% - 28px);
+  }
+
+  .shop-heading h1 {
+    font-size: 25px;
+  }
+
+}

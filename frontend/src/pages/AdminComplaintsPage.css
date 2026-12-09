@@ -1,0 +1,41 @@
+.admin-complaint-list {
+  display: grid;
+  gap: 10px;
+}
+
+.admin-complaint-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 10px 16px;
+}
+
+.admin-complaint-copy h2 {
+  margin: 0 0 6px;
+  color: #183d2a;
+  font-size: 13px;
+}
+
+.admin-complaint-copy p {
+  margin: 0;
+  color: #526357;
+  font-size: 12px;
+}
+
+.admin-complaint-copy span {
+  display: block;
+  margin-top: 8px;
+  color: #77847a;
+  font-size: 10px;
+}
+
+.admin-complaint-copy .admin-complaint-response {
+  margin-top: 8px;
+  color: #087a3d;
+}
+
+.admin-complaint-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 7px;
+}

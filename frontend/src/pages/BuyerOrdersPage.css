@@ -1,0 +1,112 @@
+.buyer-orders-list {
+  display: grid;
+  gap: 12px;
+}
+
+.buyer-order-card {
+  padding: 15px;
+  border: 1px solid #e4ebe1;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.buyer-order-card-heading,
+.buyer-order-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.buyer-order-card-heading > div {
+  display: grid;
+  gap: 5px;
+}
+
+.buyer-order-card-heading strong {
+  color: #183d2a;
+  font-size: 12px;
+}
+
+.buyer-order-card-heading > div > span,
+.buyer-order-card-footer > span {
+  color: #77847a;
+  font-size: 10px;
+}
+
+.buyer-order-card-lines {
+  margin: 12px 0;
+  padding: 9px 0;
+  border-top: 1px solid #edf1eb;
+  border-bottom: 1px solid #edf1eb;
+}
+
+.buyer-order-card-lines p {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 5px 0;
+  color: #526357;
+  font-size: 11px;
+}
+
+.buyer-order-card-lines strong,
+.buyer-order-card-footer > strong {
+  color: #183d2a;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.buyer-delivery-fee {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+  padding: 0.8rem;
+  border-radius: 0.65rem;
+  background: #f1f7ec;
+}
+
+.buyer-delivery-fee > div:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  color: #183d2a;
+  font-size: 0.84rem;
+}
+
+.buyer-delivery-fee p,
+.buyer-delivery-notice {
+  margin: 0;
+  color: #315a3e;
+  font-size: 0.82rem;
+}
+
+.buyer-delivery-fee-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.buyer-delivery-reject {
+  min-height: 2rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #d5dfd1;
+  border-radius: 0.45rem;
+  background: #fff;
+  color: #526357;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78rem;
+}
+
+.buyer-delivery-notice {
+  padding: 0.7rem 0;
+}
+
+@media (max-width: 600px) {
+  .buyer-order-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

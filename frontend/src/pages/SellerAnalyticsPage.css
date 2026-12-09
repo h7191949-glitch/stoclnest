@@ -1,0 +1,30 @@
+.seller-analytics-status {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.seller-analytics-status > div {
+  display: grid;
+  gap: 7px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f1f7ec;
+}
+
+.seller-analytics-status span {
+  color: #607066;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.seller-analytics-status strong {
+  color: #183d2a;
+  font-size: 19px;
+}
+
+@media (max-width: 520px) {
+  .seller-analytics-status {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,63 @@
+
+.category-card {
+  min-width: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 11px;
+  background: #f4f5f7;
+  text-align: center;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 13px rgba(24,61,42,.1);
+}
+
+.category-image {
+  height: 73px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #edf2eb;
+}
+
+.category-emoji {
+  font-size: 41px;
+  line-height: 1;
+}
+
+.category-card h3 {
+  min-height: 29px;
+  margin: 0;
+  padding: 5px 4px 6px;
+  color: #202a23;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.special-category-image {
+  background: #e7f2e1;
+}
+
+.special-category-image svg {
+  width: 53px;
+  height: 53px;
+  padding: 10px;
+  border-radius: 50%;
+  background: #e32f32;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .category-image {
+    height: 75px;
+  }
+
+  .category-card h3 {
+    min-height: 34px;
+    font-size: 8px;
+  }
+}

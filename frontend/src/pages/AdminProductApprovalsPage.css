@@ -1,0 +1,73 @@
+.admin-product-approval-list {
+  display: grid;
+  gap: 10px;
+}
+
+.admin-product-approval-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 18px;
+}
+
+.admin-product-approval-card h2 {
+  margin: 0 0 5px;
+  color: #183d2a;
+  font-size: 13px;
+}
+
+.admin-product-approval-card p,
+.admin-product-approval-card span {
+  margin: 0;
+  color: #6b796e;
+  font-size: 10px;
+}
+
+.admin-product-approval-card span {
+  display: inline-block;
+  margin-top: 5px;
+}
+
+.admin-product-approval-card > strong {
+  color: #087a3d;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.admin-product-approval-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.admin-reject-button {
+  min-height: 32px;
+  padding: 0 11px;
+  border: 1px solid #f1c8c4;
+  border-radius: 6px;
+  background: white;
+  color: #b42318;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.admin-reject-button:disabled {
+  cursor: wait;
+  opacity: .6;
+}
+
+@media (max-width: 620px) {
+  .admin-product-approval-card {
+    grid-template-columns: 1fr auto;
+  }
+
+  .admin-product-approval-card > strong {
+    grid-column: 1;
+  }
+
+  .admin-product-approval-actions {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    flex-direction: column;
+  }
+}

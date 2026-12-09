@@ -1,0 +1,80 @@
+.location-search {
+  position: relative;
+}
+
+.location-search-form label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #183d2a;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.location-search-form > div {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.location-search-form input {
+  flex: 1;
+  min-width: 0;
+  min-height: 2.7rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #d5e0d4;
+  border-radius: 0.55rem;
+  font: inherit;
+}
+
+.location-search-form button {
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: #087a3d;
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.location-search-form button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.location-search-error {
+  margin: 0.45rem 0 0;
+  color: #a1372a;
+  font-size: 0.83rem;
+}
+
+.location-search-results {
+  position: absolute;
+  z-index: 1200;
+  top: 100%;
+  right: 0;
+  left: 0;
+  max-height: 13rem;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #d5e0d4;
+  border-radius: 0.55rem;
+  background: #fff;
+  box-shadow: 0 8px 24px #183d2a1c;
+  list-style: none;
+}
+
+.location-search-results button {
+  width: 100%;
+  padding: 0.75rem;
+  border: 0;
+  background: #fff;
+  color: #304537;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.location-search-results button:hover {
+  background: #f1f7ec;
+}

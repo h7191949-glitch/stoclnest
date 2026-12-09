@@ -1,0 +1,134 @@
+.location-picker-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1600;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: #10281dcc;
+}
+
+.location-picker-dialog {
+  width: min(760px, 100%);
+  max-height: min(92vh, 900px);
+  padding: 1.15rem;
+  overflow: auto;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 20px 70px #0004;
+}
+
+.location-picker-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.location-picker-header h2 {
+  margin: 0;
+  color: #183d2a;
+  font-size: 1.2rem;
+}
+
+.location-picker-header p {
+  margin: 0.35rem 0 0;
+  color: #647568;
+  font-size: 0.88rem;
+}
+
+.location-picker-header > button {
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  border-radius: 50%;
+  background: #f1f7ec;
+  color: #183d2a;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.location-current-button {
+  margin: 0.85rem 0;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid #087a3d;
+  border-radius: 0.55rem;
+  background: #fff;
+  color: #087a3d;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.location-picker-loading {
+  margin: 0.6rem 0;
+  color: #647568;
+  font-size: 0.85rem;
+}
+
+.location-instructions {
+  display: block;
+  margin-top: 0.8rem;
+  color: #183d2a;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+.location-instructions textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.4rem;
+  padding: 0.65rem;
+  border: 1px solid #d5e0d4;
+  border-radius: 0.55rem;
+  font: inherit;
+  resize: vertical;
+}
+
+.location-picker-error {
+  color: #a1372a;
+  font-size: 0.85rem;
+}
+
+.location-picker-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.location-picker-actions button {
+  min-height: 2.65rem;
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: #087a3d;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.location-picker-actions .location-cancel-button {
+  border: 1px solid #ccd8cd;
+  background: #fff;
+  color: #304537;
+}
+
+.location-picker-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 540px) {
+  .location-picker-backdrop {
+    padding: 0;
+  }
+
+  .location-picker-dialog {
+    max-height: 100vh;
+    border-radius: 0;
+    padding: 1rem;
+  }
+}

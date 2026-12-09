@@ -1,0 +1,135 @@
+.payment-summary-card {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1rem;
+  border: 1px solid #e1e9de;
+  border-radius: 0.8rem;
+  background: #fff;
+}
+
+.payment-summary-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.payment-summary-heading > div {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.payment-summary-heading strong {
+  color: #183d2a;
+}
+
+.payment-summary-heading small,
+.payment-summary-buyer {
+  color: #647568;
+  font-size: 0.78rem;
+}
+
+.payment-summary-buyer {
+  margin: 0;
+}
+
+.payment-summary-values {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.payment-summary-values > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.6rem;
+  border-radius: 0.5rem;
+  background: #f5f8f2;
+  font-size: 0.82rem;
+}
+
+.payment-summary-values span {
+  color: #526357;
+}
+
+.payment-summary-values strong {
+  color: #183d2a;
+  text-align: right;
+}
+
+.payment-status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.45rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: #f1f7ec;
+  color: #315a3e;
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.payment-status-failed,
+.payment-status-refunded {
+  background: #fff0ee;
+  color: #a1372a;
+}
+
+.payment-status-processing,
+.payment-status-pending {
+  background: #fff6df;
+  color: #76550b;
+}
+
+.payment-history {
+  display: grid;
+  gap: 0.55rem;
+  border-top: 1px solid #edf1eb;
+  padding-top: 0.7rem;
+}
+
+.payment-history h3 {
+  margin: 0;
+  color: #183d2a;
+  font-size: 0.86rem;
+}
+
+.payment-history-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.78rem;
+}
+
+.payment-history-row > span:first-child {
+  display: grid;
+  min-width: 0;
+  gap: 0.2rem;
+}
+
+.payment-history-row strong {
+  overflow: hidden;
+  color: #304537;
+  text-overflow: ellipsis;
+}
+
+.payment-history-row small {
+  color: #647568;
+}
+
+@media (max-width: 560px) {
+  .payment-summary-values {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-history-row {
+    grid-template-columns: 1fr auto;
+  }
+
+  .payment-history-row .payment-status {
+    grid-column: 2;
+  }
+}

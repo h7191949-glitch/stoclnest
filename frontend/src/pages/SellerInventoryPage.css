@@ -1,0 +1,31 @@
+.seller-inventory-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.seller-inventory-summary article {
+  display: grid;
+  gap: 7px;
+  padding: 14px;
+  border: 1px solid #e4ebe1;
+  border-radius: 10px;
+  background: white;
+}
+
+.seller-inventory-summary span {
+  color: #6b796e;
+  font-size: 11px;
+}
+
+.seller-inventory-summary strong {
+  color: #183d2a;
+  font-size: 22px;
+}
+
+@media (max-width: 520px) {
+  .seller-inventory-summary {
+    grid-template-columns: 1fr;
+  }
+}

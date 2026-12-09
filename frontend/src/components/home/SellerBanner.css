@@ -1,0 +1,163 @@
+
+.seller-banner {
+  max-width: 1150px;
+  margin: 65px auto;
+  padding: 38px;
+  background: #183D2A;
+  color: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.seller-banner-icon {
+  min-width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  color: #b9ff66;
+  background: #2b5638;
+  border-radius: 18px;
+}
+
+.seller-banner > div:nth-child(2) {
+  flex: 1;
+}
+
+.seller-banner span {
+  color: #b9ff66;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.seller-banner h2 {
+  font-size: 28px;
+  margin: 8px 0;
+}
+
+.seller-banner p {
+  color: #d0dfd2;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.seller-banner-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 18px;
+  background: #b9ff66;
+  color: #183D2A;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+@media (max-width: 750px) {
+  .seller-banner {
+    margin: 40px 5%;
+    padding: 28px;
+    flex-wrap: wrap;
+  }
+
+  .seller-banner-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 450px) {
+  .seller-banner {
+    gap: 16px;
+  }
+
+  .seller-banner h2 {
+    font-size: 23px;
+  }
+}
+
+.seller-banner {
+  width: min(1090px, calc(100% - 68px));
+  margin: 26px auto;
+  padding: 22px 26px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-radius: 14px;
+  background: #edf8e8;
+  color: #17241d;
+}
+
+.seller-banner-icon {
+  min-width: 0;
+  width: auto;
+  height: auto;
+  display: grid;
+  place-items: center;
+  border-radius: 0;
+  background: transparent;
+  color: #1c8b45;
+}
+
+.seller-banner span {
+  color: #1c8b45;
+  font-size: 10px;
+  letter-spacing: 0;
+}
+
+.seller-banner h2 {
+  margin: 4px 0;
+  font-size: 20px;
+}
+
+.seller-banner p {
+  margin: 0;
+  color: #5b695f;
+  font-size: 12px;
+}
+
+.seller-banner-btn {
+  margin-left: auto;
+  padding: 11px 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 20px;
+  background: #0c4b2c;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 750px) {
+  .seller-banner {
+    width: calc(100% - 28px);
+    margin: 26px auto;
+    padding: 18px;
+  }
+
+  .seller-banner-btn {
+    width: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .seller-banner {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .seller-banner > div:nth-child(2) {
+    flex: 1;
+    min-width: 190px;
+  }
+
+  .seller-banner-btn {
+    margin-left: 0;
+  }
+}

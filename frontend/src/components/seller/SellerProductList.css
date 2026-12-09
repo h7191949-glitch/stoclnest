@@ -1,0 +1,134 @@
+.seller-product-list {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #e8ece8;
+  border-radius: 10px;
+  background: white;
+}
+
+.seller-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.seller-section-heading h2 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.seller-section-heading > span {
+  color: #77847a;
+  font-size: 10px;
+}
+
+.seller-list-empty {
+  padding: 22px 10px;
+  color: #77847a;
+  font-size: 12px;
+  text-align: center;
+}
+
+.seller-products-table-wrap {
+  overflow-x: auto;
+}
+
+.seller-products-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10px;
+  text-align: left;
+}
+
+.seller-products-table th {
+  padding: 9px 7px;
+  background: #f5f8f4;
+  color: #66746a;
+  font-size: 9px;
+}
+
+.seller-products-table td {
+  padding: 9px 7px;
+  border-bottom: 1px solid #eef1ee;
+  color: #405046;
+  white-space: nowrap;
+}
+
+.seller-products-table td:first-child {
+  min-width: 130px;
+  white-space: normal;
+}
+
+.seller-products-table td:first-child strong,
+.seller-products-table td:first-child small {
+  display: block;
+}
+
+.seller-products-table td:first-child strong {
+  color: #26372c;
+}
+
+.seller-products-table td:first-child small {
+  margin-top: 4px;
+  color: #809086;
+}
+
+.seller-products-table input {
+  width: 60px;
+  padding: 5px;
+  border: 1px solid #d7e2d7;
+  border-radius: 5px;
+}
+
+.seller-product-status {
+  padding: 4px 7px;
+  border-radius: 10px;
+  background: #fff4df;
+  color: #a46108;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.seller-status-active {
+  background: #e7f5e8;
+  color: #167437;
+}
+
+.seller-status-inactive,
+.seller-status-expired {
+  background: #fff0ef;
+  color: #b42318;
+}
+
+.seller-row-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.seller-row-actions button {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e2e8e2;
+  border-radius: 5px;
+  background: #fff;
+  color: #315d3b;
+  cursor: pointer;
+}
+
+.seller-row-actions button:last-child {
+  color: #b42318;
+}
+
+.seller-row-actions button:disabled {
+  cursor: wait;
+  opacity: .5;
+}
+
+.seller-inline-error {
+  color: #b42318;
+  font-size: 11px;
+}

@@ -1,0 +1,272 @@
+.dashboard-notice {
+  margin: 0 0 15px;
+  padding: 11px 13px;
+  border: 1px solid #bee1c3;
+  border-radius: 8px;
+  background: #edf8e8;
+  color: #176f35;
+  font-size: 12px;
+}
+
+.dashboard-state,
+.dashboard-empty {
+  padding: 18px 10px;
+  color: #718076;
+  font-size: 12px;
+  text-align: center;
+}
+
+.dashboard-error {
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff0ef;
+  color: #b42318;
+  font-size: 12px;
+}
+
+.buyer-dashboard-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(270px, .8fr);
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.dashboard-panel {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #e8ece8;
+  border-radius: 10px;
+  background: white;
+}
+
+.dashboard-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.dashboard-panel-heading h2 {
+  margin: 0;
+  color: #17241d;
+  font-size: 14px;
+}
+
+.dashboard-panel-heading > a {
+  color: #1d7e3b;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.buyer-deals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.buyer-order-list {
+  display: grid;
+}
+
+.buyer-order-row {
+  min-height: 53px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #eef1ee;
+  font-size: 10px;
+}
+
+.buyer-order-row:last-child {
+  border-bottom: 0;
+}
+
+.buyer-order-row > div {
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.buyer-order-row > div strong {
+  color: #25372a;
+}
+
+.buyer-order-row > div span {
+  color: #78847b;
+}
+
+.buyer-order-row > strong {
+  color: #1d7e3b;
+  white-space: nowrap;
+}
+
+.buyer-report-issue,
+.buyer-complaint-form button,
+.buyer-complaint-success button {
+  min-height: 28px;
+  padding: 0 8px;
+  border: 1px solid #dce5dc;
+  border-radius: 5px;
+  background: white;
+  color: #315d3b;
+  cursor: pointer;
+  font-size: 9px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.buyer-complaint-form,
+.buyer-complaint-success {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 10px 0;
+  border-top: 1px solid #eef1ee;
+}
+
+.buyer-complaint-form label {
+  display: grid;
+  gap: 4px;
+  color: #657369;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.buyer-complaint-form input,
+.buyer-complaint-form textarea {
+  min-width: 0;
+  padding: 7px;
+  border: 1px solid #dce5dc;
+  border-radius: 5px;
+  color: #26372c;
+  font: inherit;
+}
+
+.buyer-complaint-form > div,
+.buyer-complaint-success {
+  grid-column: 1 / -1;
+}
+
+.buyer-complaint-form > div {
+  display: flex;
+  gap: 7px;
+}
+
+.buyer-complaint-form > p {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #b42318;
+  font-size: 10px;
+}
+
+.buyer-complaint-success {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #176f35;
+  font-size: 10px;
+}
+
+.buyer-order-row > .buyer-complaint-success {
+  display: flex;
+}
+
+.order-status {
+  padding: 4px 6px;
+  border-radius: 10px;
+  background: #fff4df;
+  color: #a46108;
+  font-size: 8px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status-delivered {
+  background: #e7f5e8;
+  color: #167437;
+}
+
+.status-cancelled {
+  background: #fff0ef;
+  color: #b42318;
+}
+
+.buyer-tracking-panel {
+  display: grid;
+  gap: 10px;
+}
+
+.buyer-tracking-panel .dashboard-panel-heading {
+  margin-bottom: 0;
+}
+
+.tracking-row {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid #eef1ee;
+  color: #425348;
+  font-size: 10px;
+}
+
+.tracking-progress {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.tracking-progress span {
+  color: #929b94;
+  font-size: 8px;
+  text-align: center;
+}
+
+.tracking-progress span.tracking-complete {
+  color: #15813b;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .buyer-dashboard-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .buyer-deals-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tracking-row {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .tracking-progress {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .buyer-order-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .buyer-order-row > strong {
+    grid-column: 1;
+  }
+
+  .buyer-report-issue {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .buyer-complaint-form {
+    grid-template-columns: 1fr;
+  }
+}

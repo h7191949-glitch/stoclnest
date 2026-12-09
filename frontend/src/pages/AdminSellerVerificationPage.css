@@ -1,0 +1,58 @@
+.admin-verification-list {
+  display: grid;
+  gap: 10px;
+}
+
+.admin-verification-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.admin-verification-card h2 {
+  margin: 0 0 6px;
+  color: #183d2a;
+  font-size: 14px;
+}
+
+.admin-verification-card p,
+.admin-verification-card span {
+  margin: 0;
+  color: #6b796e;
+  font-size: 11px;
+}
+
+.admin-verification-card span {
+  display: inline-block;
+  margin-top: 5px;
+}
+
+.admin-verification-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.admin-reject-button {
+  min-height: 32px;
+  padding: 0 11px;
+  border: 1px solid #f1c8c4;
+  border-radius: 6px;
+  background: white;
+  color: #b42318;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.admin-reject-button:disabled {
+  cursor: wait;
+  opacity: .6;
+}
+
+@media (max-width: 520px) {
+  .admin-verification-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

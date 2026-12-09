@@ -1,0 +1,68 @@
+.delivery-table-wrap {
+  overflow-x: auto;
+}
+
+.delivery-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 11px;
+}
+
+.delivery-table th {
+  padding: 10px 8px;
+  background: #f1f7ec;
+  color: #5e6f63;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.delivery-table td {
+  max-width: 240px;
+  padding: 11px 8px;
+  border-bottom: 1px solid #edf1eb;
+  color: #405046;
+  overflow-wrap: anywhere;
+}
+
+.delivery-table td strong,
+.delivery-table td small {
+  display: block;
+}
+
+.delivery-table td strong {
+  color: #2b3c30;
+}
+
+.delivery-table td small {
+  margin-top: 4px;
+  color: #7b887e;
+  font-size: 10px;
+}
+
+.delivery-order-link {
+  color: #087a3d;
+  font-weight: 700;
+}
+
+.delivery-state {
+  display: inline-flex;
+  padding: 4px 8px;
+  border-radius: 10px;
+  background: #fff4df;
+  color: #8c5b10;
+  font-size: 9px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.delivery-picked_up,
+.delivery-in_transit {
+  background: #e7f1fb;
+  color: #2a669a;
+}
+
+.delivery-delivered {
+  background: #e7f5e8;
+  color: #167437;
+}

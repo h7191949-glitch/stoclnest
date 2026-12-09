@@ -1,0 +1,29 @@
+.not-found-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  text-align: center;
+}
+
+.not-found-page > p {
+  margin: 0;
+  color: #2da743;
+  font-size: 64px;
+  font-weight: 800;
+}
+
+.not-found-page h1 {
+  margin: 5px 0 20px;
+  color: #183d2a;
+}
+
+.not-found-page a {
+  padding: 11px 16px;
+  border-radius: 8px;
+  background: #0c4b2c;
+  color: white;
+  font-weight: 700;
+}

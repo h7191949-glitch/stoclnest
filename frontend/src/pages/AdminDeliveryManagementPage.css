@@ -1,0 +1,59 @@
+.admin-delivery-management-page {
+  min-width: 0;
+}
+
+.admin-delivery-notice {
+  padding: 11px 13px;
+  border-radius: 8px;
+  background: #edf8e8;
+  color: #176f35;
+  font-size: 12px;
+}
+
+.admin-partner-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.admin-partner-form label {
+  display: grid;
+  gap: 5px;
+  color: #657369;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.admin-partner-form input,
+.admin-partner-select,
+.admin-delivery-fee-input {
+  min-width: 0;
+  min-height: 36px;
+  padding: 7px 9px;
+  border: 1px solid #dce5dc;
+  border-radius: 6px;
+  background: white;
+  color: #26372c;
+  font: inherit;
+}
+
+.admin-partner-form > button {
+  min-height: 36px;
+  align-self: end;
+}
+
+.admin-partner-select {
+  max-width: 190px;
+  font-size: 11px;
+}
+
+.admin-delivery-fee-input {
+  width: 7rem;
+  font-size: 11px;
+}
+
+@media (max-width: 520px) {
+  .admin-partner-form {
+    grid-template-columns: 1fr;
+  }
+}

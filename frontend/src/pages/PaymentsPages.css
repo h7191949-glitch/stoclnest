@@ -1,0 +1,78 @@
+.payments-page {
+  display: grid;
+  gap: 1rem;
+  width: 100%;
+}
+
+.payments-page-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.buyer-payment-item {
+  display: grid;
+  justify-items: start;
+  gap: 0.6rem;
+}
+
+.payment-primary-button {
+  min-height: 2.5rem;
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: #087a3d;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.payment-primary-button:hover:not(:disabled) {
+  background: #183d2a;
+}
+
+.payment-primary-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.payment-page-notice {
+  margin: 0;
+  padding: 0.8rem 1rem;
+  border: 1px solid #d5e6cf;
+  border-radius: 0.6rem;
+  background: #f1f7ec;
+  color: #315a3e;
+  font-size: 0.88rem;
+}
+
+.payments-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.8rem;
+}
+
+.payments-overview > div {
+  display: grid;
+  gap: 0.3rem;
+  padding: 1rem;
+  border: 1px solid #e1e9de;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.payments-overview span {
+  color: #647568;
+  font-size: 0.82rem;
+}
+
+.payments-overview strong {
+  color: #183d2a;
+  font-size: 1.15rem;
+}
+
+.payments-privacy-note {
+  margin: 0;
+  color: #647568;
+  font-size: 0.8rem;
+}

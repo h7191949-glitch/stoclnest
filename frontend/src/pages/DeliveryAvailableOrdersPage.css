@@ -1,0 +1,91 @@
+.delivery-available-orders-page {
+  min-width: 0;
+}
+
+.delivery-available-help {
+  margin: 0 0 1rem;
+  color: #647568;
+  font-size: 0.9rem;
+}
+
+.delivery-available-table td small {
+  display: block;
+  margin-top: 0.3rem;
+  color: #647568;
+}
+
+.delivery-available-table {
+  min-width: 56rem;
+}
+
+.delivery-map-link {
+  display: inline-block;
+  margin-top: 0.4rem;
+  color: #087a3d;
+  font-size: 0.78rem;
+  font-weight: 650;
+}
+
+.delivery-bid-form {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-width: 8rem;
+}
+
+.delivery-bid-form span {
+  color: #647568;
+  font-size: 0.85rem;
+}
+
+.delivery-bid-form input {
+  width: 7rem;
+  min-height: 2.4rem;
+  padding: 0.4rem;
+  border: 1px solid #d5dfd1;
+  border-radius: 0.45rem;
+  color: #183d2a;
+  font: inherit;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.delivery-accept-button {
+  min-height: 2.5rem;
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: #087a3d;
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.delivery-accept-button:hover:not(:disabled) {
+  background: #183d2a;
+}
+
+.delivery-accept-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.delivery-available-notice {
+  margin: 0 0 1rem;
+  color: #087a3d;
+}
+
+@media (max-width: 640px) {
+  .delivery-available-table {
+    min-width: 56rem;
+  }
+}

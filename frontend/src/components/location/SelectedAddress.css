@@ -1,0 +1,55 @@
+.selected-address {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #dce8d7;
+  border-radius: 0.7rem;
+  background: #f1f7ec;
+}
+
+.selected-address strong {
+  color: #183d2a;
+  font-size: 0.9rem;
+}
+
+.selected-address p {
+  margin: 0.35rem 0;
+  color: #304537;
+  line-height: 1.45;
+}
+
+.selected-address small {
+  display: block;
+  margin-top: 0.25rem;
+  color: #647568;
+}
+
+.selected-address button {
+  flex: none;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid #087a3d;
+  border-radius: 0.45rem;
+  background: #fff;
+  color: #087a3d;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.selected-address-empty {
+  margin: 0;
+  color: #647568;
+  font-size: 0.88rem;
+}
+
+.selected-address-compact {
+  margin: 0.75rem 0;
+}
+
+@media (max-width: 520px) {
+  .selected-address {
+    flex-direction: column;
+  }
+}
