@@ -14,7 +14,7 @@ The API listens on port `5000` by default; set `PORT` to override it.
 
 ## Vercel deployment
 
-Create a Vercel project with the backend directory as its root. The backend targets Node.js 22.x, and Prisma Client is generated during dependency installation. Set `DATABASE_URL`, `JWT_SECRET`, and `FRONTEND_URL` in the Vercel project environment; set `FRONTEND_URL` to `https://stocknest-frontend.vercel.app`. Configure the Safepay variables listed above when online payments are enabled.
+Create a Vercel project with the backend directory as its root. The backend targets Node.js 22.x. Prisma Client is generated during dependency installation and again by the Vercel build; `vercel.json` includes the generated client directory in the Express function. Set `DATABASE_URL`, `JWT_SECRET`, and `FRONTEND_URL` in the Vercel project environment; set `FRONTEND_URL` to `https://stocknest-frontend.vercel.app`. Configure the Safepay variables listed above when online payments are enabled.
 
 Database migrations are not run automatically during deployment. Apply them deliberately with `npm run db:deploy` from the backend project when the production database is ready.
 
