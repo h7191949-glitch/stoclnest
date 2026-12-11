@@ -31,7 +31,8 @@
 }
 
 .profile-form-fields input,
-.profile-form-fields textarea {
+.profile-form-fields textarea,
+.profile-form-fields select {
   width: 100%;
   min-width: 0;
   min-height: 36px;
