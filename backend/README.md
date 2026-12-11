@@ -12,6 +12,12 @@ To create the initial admin account during seeding, also set `SEED_ADMIN_EMAIL` 
 
 The API listens on port `5000` by default; set `PORT` to override it.
 
+## Vercel deployment
+
+Create a Vercel project with the backend directory as its root. The backend targets Node.js 22.x, and Prisma Client is generated during dependency installation. Set `DATABASE_URL`, `JWT_SECRET`, and `FRONTEND_URL` in the Vercel project environment; set `FRONTEND_URL` to `https://stocknest-frontend.vercel.app`. Configure the Safepay variables listed above when online payments are enabled.
+
+Database migrations are not run automatically during deployment. Apply them deliberately with `npm run db:deploy` from the backend project when the production database is ready.
+
 ## Online payments
 
 Online checkout uses Safepay hosted checkout. Copy `.env.example` to `.env` and add sandbox credentials supplied by Safepay:

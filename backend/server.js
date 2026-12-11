@@ -2,6 +2,8 @@
 import "dotenv/config";
 import express from "express";
 import cors from "cors";
+import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 import prisma from "./src/config/prisma.js";
 import authRoutes from "./routes/authRoutes.js";
 import categoryRoutes from "./routes/categoryRoutes.js";
@@ -13,7 +15,21 @@ import paymentRoutes from "./routes/paymentRoutes.js";
 
 const app = express();
 
-app.use(cors());
+const allowedOrigins = new Set(
+  [
+    "https://stocknest-frontend.vercel.app",
+    "http://localhost:5173",
+    process.env.FRONTEND_URL,
+  ]
+    .filter(Boolean)
+    .map((origin) => new URL(origin).origin),
+);
+
+app.use(cors({
+  origin(origin, callback) {
+    callback(null, !origin || allowedOrigins.has(origin));
+  },
+}));
 app.use(express.json({
   verify(req, _res, buffer) {
     if (req.originalUrl.startsWith("/api/payments/webhook/safepay")) {
@@ -69,6 +85,13 @@ app.use((error, _req, res, _next) => {
 
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
-  console.log(`StockNest server running on port ${PORT}`);
-});
+export default app;
+
+const isDirectExecution = process.argv[1]
+  && import.meta.url === pathToFileURL(resolve(process.argv[1])).href;
+
+if (isDirectExecution) {
+  app.listen(PORT, () => {
+    console.log(`StockNest server running on port ${PORT}`);
+  });
+}
