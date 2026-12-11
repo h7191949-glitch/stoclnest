@@ -18,6 +18,7 @@ const app = express();
 const allowedOrigins = new Set(
   [
     "https://stocknest-frontend.vercel.app",
+    "https://stocknest-frontend-git-main-acma18.vercel.app",
     "http://localhost:5173",
     process.env.FRONTEND_URL,
   ]
