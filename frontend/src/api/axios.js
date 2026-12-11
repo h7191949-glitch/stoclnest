@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const defaultApiUrl = import.meta.env.PROD
-  ? "https://stocknest-backend-70rm9l6jr-acma18.vercel.app/api"
+  ? "https://stock-backend-acma18.vercel.app/api"
   : "http://localhost:5000/api";
 
 const API = axios.create({
