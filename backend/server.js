@@ -19,6 +19,7 @@ const allowedOrigins = new Set(
   [
     "https://stocknest-frontend.vercel.app",
     "https://stocknest-frontend-git-main-acma18.vercel.app",
+    "https://stocknest-frontend-ro3psllno-acma18.vercel.app",
     "http://localhost:5173",
     process.env.FRONTEND_URL,
   ]
@@ -52,6 +53,10 @@ app.get("/", (req, res) => {
     success: true,
     message: "StockNest Backend is running!",
   });
+});
+
+app.get("/favicon.ico", (req, res) => {
+  res.status(204).end();
 });
 
 app.get("/test-db", async (req, res) => {
